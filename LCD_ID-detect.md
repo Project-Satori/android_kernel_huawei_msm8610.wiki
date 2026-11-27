@@ -25,17 +25,4 @@ function: get lcd id by gpio
  8	:ID0 low,	ID1 float
  9	:ID0 high,	ID1 float
  A	:ID0 float,	ID1 float, used for emulator
- ***************************************************************/
-/*
-G730:
-BOE:     ID[1:0]   {1:1} --->is is 5
-tianma:  ID[1:0]   {0:0} --->id is 0
-youda:   ID[1:0]   {1:0} --->id is 4
-BYD:     ID[1:0]   {0:1} --->id is 1
-
-
-BOE    IC     NT35517 
-tianma IC     HX8389-B 
-youda  IC     RM68190 
-BYD    IC     NT35517 
 ```
